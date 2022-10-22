@@ -1,0 +1,1 @@
+Not sure how a social wiki would work.
